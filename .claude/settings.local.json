@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip list:*)",
+      "Bash(pip install:*)",
+      "Bash(python -c \"from modules.camera import Camera; from modules.hand_tracking import HandTracker; from modules.gesture_engine import GestureEngine, Power; from modules.physics_engine import PhysicsEngine; from modules.power_engine import PowerEngine; from modules.renderer import Renderer; from modules.display import Display; print\\(''All modules imported successfully''\\)\")",
+      "Bash(python -c \"import mediapipe as mp; print\\(dir\\(mp\\)\\)\")",
+      "Bash(python -c \"from mediapipe.tasks.python import vision; print\\(dir\\(vision\\)\\)\")",
+      "Bash(python -c \":*)",
+      "Bash(python -c \"from modules.hand_tracking import HandTracker; t = HandTracker\\(\\); print\\(''HandTracker created OK''\\); t.release\\(\\)\")",
+      "Bash(python -c \"from modules.camera import Camera; from modules.hand_tracking import HandTracker; from modules.gesture_engine import GestureEngine; from modules.physics_engine import PhysicsEngine; from modules.power_engine import PowerEngine; from modules.renderer import Renderer; from modules.display import Display; print\\(''OK''\\)\")",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(grep -E \"\\\\.\\(py|html|txt|md|json|yaml|yml|css|js\\)$\")",
+      "Bash(gh api:*)"
+    ]
+  }
+}
